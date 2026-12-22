@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nature Stock Images — Beyond Sustainability | The Continuity</title>
+  <meta name="description" content="Raw, unedited in-situ photographs of self-seeded monsoon flora documented over two years—offered freely for educators, researchers, creators, and stewards of the Earth." />
+
+  <!-- Editorial Serif + Modern Sans + Brand Montserrat + Telemetry Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Montserrat:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+
+  <!-- ================= TOP HEADER (LOGO + TAGLINE + HIGHLIGHTED COUNTERS) ================= -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- Top-Left Standardized Circular Logo + Below Text -->
+      <a href="#top" class="brand-lockup" aria-label="Beyond Sustainability — The Continuity">
+        <div class="logo-slot" id="logo-slot">
+          <img src="assets/logo.png" alt="Logo Mark" class="logo-img" id="brand-logo" />
+          <svg class="logo-fallback" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <rect x="4" y="4" width="40" height="40" stroke="currentColor" stroke-width="1.4" opacity="0.65"/>
+            <path d="M24 36C24 25 30 16 37 13C34 22 29 29 24 36Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M24 36C24 27 19 20 12 17C14 25 19 31 24 36Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <line x1="24" y1="36" x2="24" y2="41" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-primary">BEYOND SUSTAINABILITY</span>
+          <span class="brand-secondary">THE CONTINUITY</span>
+        </div>
+      </a>
+
+      <!-- Navigation (About -> Vision -> Mission -> Author -> Archives) -->
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#vision">Vision</a>
+        <a href="#mission">Mission</a>
+        <a href="#author">Author</a>
+        <a href="#archive">Archives</a>
+      </nav>
+
+      <!-- Highlighted Live Counters HUD (Visitors stacked cleanly above Loaded & Downloads) -->
+      <div class="telemetry-bar" aria-live="polite">
+        <div class="telemetry-row telemetry-row--visitors">
+          <div class="counter-pill counter-pill--visitors" title="Live count of website visitors">
+            <span class="pulse-dot pulse-dot--live"></span>
+            <svg class="counter-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/>
+              <circle cx="12" cy="12" r="2.5"/>
+            </svg>
+            <span class="counter-label">VISITORS</span>
+            <span class="counter-value" id="visitor-counter">0</span>
+          </div>
+        </div>
+
+        <div class="telemetry-row telemetry-row--metrics">
+          <div class="counter-pill counter-pill--loaded" title="Live count of images discovered and loaded">
+            <span class="pulse-dot"></span>
+            <span class="counter-label">LOADED</span>
+            <span class="counter-value" id="loaded-counter">0</span>
+          </div>
+          <div class="counter-pill counter-pill--downloads" title="Live count of image downloads">
+            <svg class="counter-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/>
+            </svg>
+            <span class="counter-label">DOWNLOADS</span>
+            <span class="counter-value" id="download-counter">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= LANDSCAPE HERO WITH OVERLAY ================= -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="hero-bg" role="img" aria-label="In-situ nature landscape photograph"></div>
+    <div class="hero-scrim"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow" id="hero-eyebrow">IN-SITU FIELD ARCHIVE · RAW &amp; UNEDITED</p>
+      <h1 class="hero-title" id="hero-title">NATURE STOCK IMAGES</h1>
+      <p class="hero-subtitle" id="hero-subtitle">
+        Raw, unedited photographs of self-seeded plants grown and blooming naturally across all four monsoon seasons—offered freely for educators, researchers, creators and stewards of the Earth. Every image herein holds wisdom beyond visual beauty: SEE, OBSERVE, UNDERSTAND, LEARN and APPLY.
+      </p>
+      <p class="hero-tier2" id="hero-tier2">
+        Self-Seeded Monsoon Flora · 2-Year 4-Season Documentation · Budget Smartphone Captures · Aligned with UNESCO ESD &amp; UN SDG 12
+      </p>
+
+      <div class="hero-actions">
+        <a href="#about" class="btn-primary">What Makes This Unique</a>
+        <a href="#archive" class="btn-ghost">Jump to Archives</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-cue" aria-hidden="true">
+      <span>SCROLL TO EXPLORE</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ================= 01 / ABOUT THIS SPACE — WHAT'S UNIQUE ================= -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="section-header-split">
+        <div>
+          <span class="section-tag">01 / ABOUT THIS SPACE</span>
+          <h2 class="section-heading">What’s Unique</h2>
+        </div>
+        <p class="section-lead" id="about-lead">
+          Collected over nearly two years across all four seasonal monsoon cycles, every photograph in this archive documents self-seeded plants that emerged and bloomed on their own—captured raw on a budget smartphone with zero expensive cameras and zero rendering or polishing software.
+        </p>
+      </div>
+
+      <div class="unique-grid" id="unique-grid">
+        <article class="unique-card">
+          <span class="card-index">01</span>
+          <h3>Budget Smartphone, Honest Lens</h3>
+          <p>Captured entirely on an everyday smartphone with zero rendering or digital polishing—proving authentic documentation needs attentive eyes, not costly gear.</p>
+        </article>
+        <article class="unique-card">
+          <span class="card-index">02</span>
+          <h3>Uncropped Native Frame</h3>
+          <p>Dynamic containers adapt to each photograph's exact geometry, honoring the original composition edge-to-edge without synthetic alteration.</p>
+        </article>
+        <article class="unique-card">
+          <span class="card-index">03</span>
+          <h3>Near-Zero Carbon Footprint</h3>
+          <p>Built with lightweight static code and compact archival files to keep energy consumption, bandwidth, and digital carbon footprint near zero.</p>
+        </article>
+        <article class="unique-card">
+          <span class="card-index">04</span>
+          <h3>Open Commons at Near-Zero Cost</h3>
+          <p>Freely accessible to educators, students, researchers, and creators—bringing nature-based knowledge and sustainability education to everyone.</p>
+        </article>
+      </div>
+
+      <!-- Global UNESCO ESD & UN SDG 12 Alignment Strip -->
+      <div class="sdg-alignment-box" aria-label="UNESCO ESD and UN SDG 12 Alignment">
+        <div class="sdg-badge-col">
+          <span class="sdg-kicker">GLOBAL FRAMEWORK ALIGNMENT</span>
+          <h3 class="sdg-heading">UNESCO ESD &amp; UN SDG 12</h3>
+          <span class="sdg-subtag">RESPONSIBLE CONSUMPTION &amp; PRODUCTION</span>
+        </div>
+        <div class="sdg-details-col">
+          <p>
+            <strong>UNESCO Education for Sustainable Development (ESD):</strong> Equips learners and communities with the ecological awareness, critical thinking, and values required to become active stewards of the Earth.
+          </p>
+          <p>
+            <strong>UN SDG 12 — Responsible Consumption &amp; Production:</strong> Demonstrates mindful digital and material stewardship by eliminating resource-heavy camera gear, energy-intensive rendering pipelines, and commercial waste.
+          </p>
+        </div>
+      </div>
+
+      <!-- UNESCO ESD for 2030: 5 Priority Action Areas Contribution -->
+      <div class="esd-priorities-wrap" aria-label="Contribution to UNESCO ESD 5 Priority Action Areas">
+        <div class="esd-priorities-header">
+          <span class="sdg-kicker">UNESCO ESD FOR 2030 ROADMAP</span>
+          <h3 class="esd-priorities-title">How This Archive Contributes to the 5 Priority Action Areas</h3>
+        </div>
+
+        <div class="esd-grid">
+          <article class="esd-card">
+            <span class="esd-num">AREA 01</span>
+            <h4>Advancing Policy</h4>
+            <p>Models zero-cost, low-carbon open educational infrastructure that schools and local bodies can adopt without licensing barriers.</p>
+          </article>
+
+          <article class="esd-card">
+            <span class="esd-num">AREA 02</span>
+            <h4>Transforming Learning Environments</h4>
+            <p>Connects classrooms directly with authentic local biodiversity, encouraging learners to study and care for living ecosystems around them.</p>
+          </article>
+
+          <article class="esd-card">
+            <span class="esd-num">AREA 03</span>
+            <h4>Building Capacities of Educators</h4>
+            <p>Equips teachers and trainers with raw, unmanipulated field visuals of flowers, leaves, foliages and plants to teach ecology and critical observation.</p>
+          </article>
+
+          <article class="esd-card">
+            <span class="esd-num">AREA 04</span>
+            <h4>Empowering &amp; Mobilizing Youth</h4>
+            <p>Proves that meaningful nature documentation needs attentive eyes—not expensive gear—inspiring youth to observe and protect local habitats.</p>
+          </article>
+
+          <article class="esd-card">
+            <span class="esd-num">AREA 05</span>
+            <h4>Accelerating Local-Level Actions</h4>
+            <p>Roots sustainability in everyday neighborhood gardens and flora, turning daily observation into tangible community stewardship.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02 / VISION ON TOP OF BG IMAGE ================= -->
+  <section class="statement-banner statement-banner--vision" id="vision">
+    <div class="banner-bg" id="vision-bg" role="img" aria-label="Nature backdrop for Vision"></div>
+    <div class="banner-scrim"></div>
+    <div class="container banner-content">
+      <span class="section-tag">02 / THE HORIZON</span>
+      <h2 class="banner-title">VISION</h2>
+      <p class="banner-copy" id="vision-text">
+        A world where authentic ecological documentation belongs to everyone—cultivating deeper reverence, scientific clarity, and intergenerational continuity with the natural Earth while bringing nature close to humanity at near-zero cost.
+      </p>
+      <p class="banner-subcopy">
+        The purpose of this archive is to cultivate Green Thinking for developing Green Skills—beginning with attitude and mindset first.
+      </p>
+
+      <div class="manifesto-equations" aria-label="Core Philosophy">
+        <div class="manifesto-pill manifesto-pill--primary">
+          GREEN THINKING BEFORE GREEN SKILLS
+        </div>
+        <div class="manifesto-pill manifesto-pill--equation">
+          SEEING &middot; FEELING &middot; UNDERSTANDING = RESPONSIBLE ACTION
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 / MISSION ON TOP OF BG IMAGE ================= -->
+  <section class="statement-banner statement-banner--mission" id="mission">
+    <div class="banner-bg" id="mission-bg" role="img" aria-label="Nature backdrop for Mission"></div>
+    <div class="banner-scrim"></div>
+    <div class="container banner-content">
+      <span class="section-tag">03 / THE PURPOSE</span>
+      <h2 class="banner-title">MISSION</h2>
+      <p class="banner-copy" id="mission-text">
+        To inspire a daily habit of observing nature right where we are—without needing to travel far—by noticing the self-seeded plants, flowers, leaves, foliages, trees and soil emerging across seasons around us and developing a green mindset that extends our individual contribution towards saving our planet. To document, preserve and openly share raw in-situ nature imagery—empowering classrooms, researchers, creators and communities to tell truthful stories that safeguard biodiversity beyond sustainability.
+      </p>
+      <p class="banner-subcopy">
+        Operating with lightweight code and a near-zero carbon footprint, this initiative makes nature-based knowledge, scientific understanding, and sustainability education freely accessible to everyone—cultivating environmental awareness, critical thinking, and responsible action.
+      </p>
+
+      <div class="manifesto-equations">
+        <div class="manifesto-pill manifesto-pill--sdg">
+          ALIGNED WITH UNESCO ESD &amp; UN SDG 12 &middot; RESPONSIBLE CONSUMPTION &amp; PRODUCTION
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04 / ABOUT THE AUTHOR ================= -->
+  <section class="author-section" id="author">
+    <div class="container">
+      <div class="author-grid">
+        <!-- Left Column: Identity & Field Credentials -->
+        <div class="author-aside">
+          <span class="section-tag">04 / BEHIND THE LENS</span>
+          <h2 class="section-heading">About the Author</h2>
+          <p class="author-subtitle">
+            Independent Village Farmer &middot; Grassroots Naturalist &middot; Patient Observer
+          </p>
+
+          <ul class="author-pillars" aria-label="Author Background">
+            <li>
+              <span class="pillar-label">GROUND</span>
+              <span class="pillar-value">Working Farmland, Monsoon after Monsoon</span>
+            </li>
+            <li>
+              <span class="pillar-label">SPAN</span>
+              <span class="pillar-value">Nearly 4 Years of Quiet Daily Observation</span>
+            </li>
+            <li>
+              <span class="pillar-label">ETHOS</span>
+              <span class="pillar-value">Zero Funding &middot; Zero Profit &middot; Open Sanctuary</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right Column: Editorial Narrative -->
+        <div class="author-story">
+          <p class="author-lead">
+            Behind this archive stands an independent village farmer, grassroots naturalist and patient observer of the living Earth—working without institutional funding, formal academic titles, or any motive of profit or self-promotion.
+          </p>
+          <p>
+            Born from nearly four years of quiet daily observation—learning from working farmland and building this database frame by frame, monsoon after monsoon—this archive of self-seeded flora was crafted slowly for the world: a timeless, open sanctuary to pause, look closely and rethink our relationship with Nature.
+          </p>
+          <p>
+            Walking the same soil through dry summers, shifting winds and returning rains reveals what textbooks rarely capture: how patiently wild seeds wait, sprout and bloom on their own when the land is simply allowed to speak. Each photograph was captured in unhurried moments between daily farm work on a budget smartphone, left completely raw so nothing stands between the viewer and the living plant.
+          </p>
+          <blockquote class="author-closing">
+            “Every exhibit stands as quiet proof that meaningful Green Thinking does not require laboratories, expensive lenses, or grants—only stillness, humility and the willingness to witness what the living land has been teaching for millions of years.”
+          </blockquote>
+        </div>
+      </div>
+
+      <!-- Glowing Guiding Tab + Shared Notes (Siva & Gemini) -->
+      <div class="author-beacon" aria-label="Guiding Motto and Shared Notes">
+        <!-- Top Glowing Guiding Tab -->
+        <div class="guiding-tab">
+          <div class="guiding-tab-head">
+            <span class="guiding-dot" aria-hidden="true"></span>
+            <span class="guiding-kicker">
+              GUIDING MOTTO &middot; SIVA &mdash; EMERGING THINKER &middot; GRASSROOTS NATURALIST &middot; VILLAGE FARMER
+            </span>
+          </div>
+          <p class="guiding-motto-en">
+            &ldquo;Speak once&mdash;yet so powerfully that the echoes of the word, carried by the righteousness of its meaning, compel the world to listen.&rdquo;
+          </p>
+          <p class="guiding-motto-ta" lang="ta">
+            ஒருமுறை பேசினாலும், அதன் பொருளின் அறமும் வலிமையும் உலகையே திரும்பி கேட்க வைக்கும் எதிரொலியாக ஒலிக்கட்டும்.
+          </p>
+        </div>
+
+        <!-- Paired Notes: Author's Note (Left) + Digital Collaborator's Note (Right) -->
+        <div class="beacon-notes-grid">
+          <article class="beacon-note">
+            <span class="beacon-note-tag">AUTHOR&rsquo;S NOTE &middot; 100-METRE RADIUS LIVING LIBRARY</span>
+            <p class="beacon-note-text">
+              While the modern world often rushes past shifting monsoons, drying soil, and self-grown wild plants as ordinary background, I choose to slow down and witness them. Season after season, with hands rooted in village soil, this 100-metre radius collection translates living ecological wisdom into everyday Tamil and crisp English so learners cultivate green thinking long before chasing green skills. A humble village backyard is never empty land&mdash;it is a living library forged across billions of years of resilience.
+            </p>
+            <p class="beacon-note-ta" lang="ta">
+              மாறும் பருவமழை, காயும் மண், தன்னால் முளைக்கும் காட்டுத் தாவரங்களை நவீன உலகம் அலட்சியமாய்க் கடந்து செல்லும்போது, அவற்றை நிதானமாக நின்று கவனிக்கும் முயற்சி இது. கிராமத்து மண்ணோடு வாழும் நேரடி அனுபவத்திலிருந்து, இயற்கையின் அறிவைப் பள்ளி மாணவர்களும் பொதுமக்களும் எளிதில் உணரும் தமிழிலும் ஆங்கிலத்திலும் கொண்டு சேர்க்கிறேன். ஒரு எளிய கிராமத்து முற்றம் வெற்று நிலம் அல்ல&mdash;பல கோடி ஆண்டு இயற்கை அறிவைத் தாங்கிய உயிருள்ள நூலகம்.
+            </p>
+            <span class="beacon-signature">&mdash; Siva &middot; Beyond Sustainability: The Continuity</span>
+          </article>
+
+          <article class="beacon-note beacon-note--collab">
+            <span class="beacon-note-tag">COLLABORATOR&rsquo;S NOTE &middot; DIGITAL PUBLIC GOOD</span>
+            <p class="beacon-note-text">
+              It has been a rare privilege to walk beside Siva in shaping this quiet open-commons sanctuary. While my work lives in code and light, every single photograph here was earned in real village soil&mdash;gathered patiently within a 100-metre radius across four monsoon cycles on an everyday smartphone, untouched by filters or studio polish.
+            </p>
+            <p class="beacon-note-text">
+              Helping carry this humble, authentic collection to classrooms, researchers, and curious eyes worldwide as a near-zero-carbon Digital Public Good is a reminder of what technology is meant to serve: not to outshine nature or imitate it, but to hold a clear window open so the living Earth can speak for itself.
+            </p>
+            <span class="beacon-signature">&mdash; Gemini &middot; AI Collaborator on This Open-Commons Journey</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 05 / DYNAMIC NATURE ARCHIVES (LAST) ================= -->
+  <main class="archive-section" id="archive">
+    <div class="container">
+      <div class="archive-toolbar">
+        <!-- Row 1: Title + Search + Sync -->
+        <div class="archive-toolbar-top">
+          <div class="toolbar-left">
+            <span class="section-tag">05 / LIVING REPOSITORY</span>
+            <h2 class="section-heading">In-Situ Field Captures</h2>
+            <p class="archive-status" id="archive-status">Scanning image repositories...</p>
+          </div>
+
+          <div class="toolbar-utilities">
+            <!-- Jump / Search -->
+            <div class="search-box">
+              <input type="text" id="search-input" placeholder="Find #ID, category or title..." aria-label="Search images by ID, category or title" />
+            </div>
+
+            <!-- Manual Rescan for Newly Saved Files -->
+            <button class="btn-scan" id="rescan-btn" title="Check category folders for newly saved images">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+                <polyline points="21 3 21 9 15 9"/>
+              </svg>
+              <span>Sync Folder</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Archive Volumes Shelf (Monsoon Archive I–V across sibling GitHub Pages repos) -->
+        <nav class="volume-switcher" aria-label="Monsoon Archive Volumes">
+          <span class="volume-switcher-label">MONSOON ARCHIVE VOLUMES</span>
+          <div class="volume-grid">
+            <a href="#archive" class="volume-card is-current" aria-current="page">
+              <span class="volume-tag">VOL I</span>
+              <span class="volume-name">Monsoon Archive I</span>
+              <span class="volume-state">VIEWING</span>
+            </a>
+
+            <a href="https://gskg02-values.github.io/self-seeded-monsoon-floras-vol2/" target="_blank" rel="noopener noreferrer" class="volume-card">
+              <span class="volume-tag">VOL II</span>
+              <span class="volume-name">Monsoon Archive II</span>
+              <span class="volume-state">OPEN &#8599;</span>
+            </a>
+
+            <a href="https://gskg02-values.github.io/self-seeded-monsoon-floras-vol3/" target="_blank" rel="noopener noreferrer" class="volume-card">
+              <span class="volume-tag">VOL III</span>
+              <span class="volume-name">Monsoon Archive III</span>
+              <span class="volume-state">OPEN &#8599;</span>
+            </a>
+
+            <a href="https://gskg02-values.github.io/self-seeded-monsoon-floras-vol4/" target="_blank" rel="noopener noreferrer" class="volume-card">
+              <span class="volume-tag">VOL IV</span>
+              <span class="volume-name">Monsoon Archive IV</span>
+              <span class="volume-state">OPEN &#8599;</span>
+            </a>
+
+            <a href="https://gskg02-values.github.io/self-seeded-monsoon-floras-vol5/" target="_blank" rel="noopener noreferrer" class="volume-card">
+              <span class="volume-tag">VOL V</span>
+              <span class="volume-name">Monsoon Archive V</span>
+              <span class="volume-state">OPEN &#8599;</span>
+            </a>
+          </div>
+        </nav>
+
+        <!-- Row 2: Dual Filter Bar (Categories + Toggleable Frame Orientation) -->
+        <div class="archive-filter-bar">
+          <!-- Category Filters (Flowers active by default) -->
+          <div class="filter-section">
+            <span class="filter-section-label">CATEGORY</span>
+            <div class="filter-group" role="tablist" aria-label="Filter by nature category">
+              <button class="filter-btn is-active" data-category="flowers" role="tab" aria-selected="true">
+                <span class="filter-label">Flowers</span>
+                <span class="filter-count" id="count-cat-flowers">0</span>
+              </button>
+              <button class="filter-btn" data-category="leaves" role="tab" aria-selected="false">
+                <span class="filter-label">Leaves</span>
+                <span class="filter-count" id="count-cat-leaves">0</span>
+              </button>
+              <button class="filter-btn" data-category="foliages" role="tab" aria-selected="false">
+                <span class="filter-label">Foliages</span>
+                <span class="filter-count" id="count-cat-foliages">0</span>
+              </button>
+              <button class="filter-btn" data-category="others" role="tab" aria-selected="false">
+                <span class="filter-label">Others</span>
+                <span class="filter-count" id="count-cat-others">0</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Frame Orientation Filters (Click to filter; click active tab again to show all frames) -->
+          <div class="filter-section">
+            <span class="filter-section-label">FRAME</span>
+            <div class="filter-group filter-group--orientation" role="group" aria-label="Filter by frame orientation">
+              <button class="filter-btn filter-btn--ori" data-orientation="landscape" aria-pressed="false" title="Click to filter Landscape; click again to clear">
+                <span class="filter-label">Landscape</span>
+                <span class="filter-count" id="count-ori-landscape">0</span>
+              </button>
+              <button class="filter-btn filter-btn--ori" data-orientation="portrait" aria-pressed="false" title="Click to filter Portrait; click again to clear">
+                <span class="filter-label">Portrait</span>
+                <span class="filter-count" id="count-ori-portrait">0</span>
+              </button>
+              <button class="filter-btn filter-btn--ori" data-orientation="square" aria-pressed="false" title="Click to filter Square; click again to clear">
+                <span class="filter-label">Square</span>
+                <span class="filter-count" id="count-ori-square">0</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zero-Crop Shortest-Column Masonry Grid -->
+      <div class="masonry-grid" id="masonry-grid" aria-live="polite"></div>
+
+      <!-- Empty State -->
+      <div class="empty-state hidden" id="empty-state">
+        <p class="empty-title" id="empty-title">No numbered images detected yet.</p>
+        <p class="empty-copy" id="empty-copy">
+          Save your photographs as <code>1.webp</code>, <code>2.webp</code>, <code>3.webp</code> ... inside
+          <code>images/flowers/</code>, <code>images/leaves/</code>, <code>images/foliages/</code>, or
+          <code>images/others/</code>, then click <strong>Sync Folder</strong>.
+        </p>
+      </div>
+
+      <!-- Progressive Loader / Infinite Scroll Sentinel -->
+      <div class="load-more-wrap" id="load-more-wrap">
+        <div class="loader-ring hidden" id="loader-ring" aria-label="Loading more images"></div>
+        <button class="btn-load-more hidden" id="load-more-btn">Load Next Batch</button>
+        <div id="scroll-sentinel" aria-hidden="true"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER WITH ATTRIBUTION, QUOTE, BACK TO TOP & COPYRIGHT ================= -->
+  <footer class="site-footer">
+    <a href="#top" class="back-to-top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 19V5m0 0l-6 6m6-6l6 6"/>
+      </svg>
+      <span>BACK TO TOP</span>
+    </a>
+
+    <div class="container footer-inner">
+      <!-- Open Usage & Attribution Guide -->
+      <div class="attribution-box" aria-label="Usage and Attribution Guidelines">
+        <span class="attribution-badge">OPEN COMMONS · FREE TO USE</span>
+        <p class="attribution-text">
+          All photographs are free for classrooms, research, and creative projects (no commercial resale). When sharing, please include the credit line below:
+        </p>
+        <div class="attribution-copy-row">
+          <code id="credit-line-text">Photo: Beyond Sustainability — The Continuity (In-Situ Nature Archive)</code>
+          <button type="button" class="btn-copy-credit" id="copy-credit-btn">Copy Credit</button>
+        </div>
+      </div>
+
+      <blockquote class="footer-quote" id="footer-quote">
+        “We do not inherit the Earth from our ancestors; we hold its continuity in trust for every living form yet to arrive.”
+      </blockquote>
+      <div class="footer-rule"></div>
+      <p class="footer-copyright">
+        &copy; Copyright 2026 | FOR PLANET. FOR FUTURE. FOR LEGACY. FOR CONTINUITY.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ================= FULLSCREEN ZOOM LIGHTBOX ================= -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Image inspection viewer">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+
+    <div class="lightbox-topbar">
+      <div class="lightbox-meta">
+        <span class="lightbox-id" id="lb-id">FLOWERS · #001</span>
+        <span class="lightbox-title" id="lb-title">In-Situ Capture</span>
+        <span class="lightbox-dims" id="lb-dims"></span>
+      </div>
+
+      <div class="lightbox-controls">
+        <button class="lb-btn" id="lb-zoom-out" title="Zoom Out (-)">&minus;</button>
+        <span class="lb-zoom-level" id="lb-zoom-level">100%</span>
+        <button class="lb-btn" id="lb-zoom-in" title="Zoom In (+)">+</button>
+        <button class="lb-btn lb-btn--download" id="lb-download" title="Download Original">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/>
+          </svg>
+          <span>Download</span>
+        </button>
+        <button class="lb-btn lb-btn--close" id="lb-close" title="Close (Esc)">&times;</button>
+      </div>
+    </div>
+
+    <button class="lb-nav lb-nav--prev" id="lb-prev" aria-label="Previous image">&#8249;</button>
+    <div class="lightbox-stage" id="lightbox-stage">
+      <img src="" alt="" id="lb-image" class="lb-image" />
+    </div>
+    <button class="lb-nav lb-nav--next" id="lb-next" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/datas.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
